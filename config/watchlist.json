@@ -1,0 +1,46 @@
+{
+  "settings": {
+    "currency_default": "EGP",
+    "min_change_percent": 1.0,
+    "min_change_absolute": 1.0,
+    "alert_cooldown_hours": 12,
+    "timezone": "Africa/Cairo"
+  },
+  "products": [
+    {
+      "id": "stand-3in1",
+      "name_ar": "ستاند موبايل قابل للطي 3 في 1",
+      "name_en": "Foldable 3-in-1 Phone Stand",
+      "my_price": 135.0,
+      "currency": "EGP",
+      "listings": [
+        {"competitor": "noon", "url": "https://www.noon.com/egypt-ar/stand-3in1/N-4412099/p/", "currency": "EGP"},
+        {"competitor": "jumia", "url": "https://www.jumia.com.eg/stand-3in1-4412.html", "currency": "EGP"},
+        {"competitor": "amazon_eg", "url": "https://www.amazon.eg/dp/B0CSTAND31", "currency": "EGP"}
+      ]
+    },
+    {
+      "id": "cable-usbc",
+      "name_ar": "كابل شحن USB-C طول 1 متر",
+      "name_en": "USB-C Charging Cable 1m",
+      "my_price": 75.0,
+      "currency": "EGP",
+      "listings": [
+        {"competitor": "noon", "url": "https://www.noon.com/egypt-ar/cable-usbc/N-5510023/p/", "currency": "EGP"},
+        {"competitor": "jumia", "url": "https://www.jumia.com.eg/cable-usbc-5521.html", "currency": "EGP"},
+        {"competitor": "amazon_eg", "url": "https://www.amazon.eg/dp/B0CCABLE01", "currency": "EGP"}
+      ]
+    },
+    {
+      "id": "powerbank-20k",
+      "name_ar": "باور بانك 20000 مللي أمبير",
+      "name_en": "20000mAh Power Bank",
+      "my_price": 199.0,
+      "currency": "SAR",
+      "listings": [
+        {"competitor": "extra_sa", "url": "https://www.extra.com/en-sa/powerbank-20k/p/7781002", "currency": "SAR"},
+        {"competitor": "noon", "url": "https://www.noon.com/saudi-ar/powerbank-20k/N-7781002/p/", "currency": "SAR"}
+      ]
+    }
+  ]
+}
